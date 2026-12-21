@@ -4,7 +4,7 @@
 - **Dashboard:** `https://langloisgabriel03.github.io/movie-poster/admin.html`
 
 ## 1. Turn on GitHub Pages
-Repository **Settings → Pages → Deploy from a branch**, pick the branch holding these files, folder `/ (root)`, Save.
+Repository **Settings → Pages → Deploy from a branch**, pick `main`, folder `/ (root)`, Save.
 
 ## 2. Connect the dashboard (once, on your phone or computer)
 1. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new): only this repository, **Contents: Read and write**.

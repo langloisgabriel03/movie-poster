@@ -21,7 +21,7 @@ function changed() { dirty = true; status('Unpublished changes'); }
 
 function api(method, body) {
   var url = 'https://api.github.com/repos/' + store('repo') + '/contents/posters.json';
-  if (method === 'GET' && store('branch')) url += '?ref=' + encodeURIComponent(store('branch'));
+  if (method === 'GET') url += '?ref=' + encodeURIComponent(store('branch') || 'main');
   return fetch(url, {
     method: method,
     cache: 'no-store',
@@ -143,7 +143,7 @@ $('publish').onclick = function () {
   $('publish').disabled = true;
   status('Publishing…');
   var body = { message: 'Update posters', content: encode(JSON.stringify(data, null, 2) + '\n'), sha: sha };
-  if (store('branch')) body.branch = store('branch');
+  body.branch = store('branch') || 'main';
   api('PUT', body).then(function (res) {
     sha = res.content.sha;
     dirty = false;

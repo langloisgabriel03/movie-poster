@@ -1,20 +1,15 @@
 # Movie posters on a Fire TV Stick
 
-- **TV screen:** `https://langloisgabriel03.github.io/movie-poster/`
-- **Dashboard:** `https://langloisgabriel03.github.io/movie-poster/admin.html`
+The TV screen and poster dashboard now live in the `party-cinema` repository:
 
-## 1. Turn on GitHub Pages
-Repository **Settings → Pages → Deploy from a branch**, pick `main`, folder `/ (root)`, Save.
+- **TV screen:** https://tooning.co/tv/ (the address in this repository redirects there)
+- **Dashboard:** https://tooning.co, profile nichon or gaybes, **Posters**
 
-## 2. Connect the dashboard (once, on your phone or computer)
-1. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new): only this repository, **Contents: Read and write**.
-2. Open the dashboard, paste the token under **Connection**, and save.
+This repository holds the Fire TV app (`android/`, `kiosk.apk`).
 
-## 3. Add posters
-1. Shopify admin → **Content → Files** → upload the poster → copy link.
-2. Paste the link in the dashboard, tick the posters to show, press **Publish to TV**.
-
-The TV picks up changes in about 1–3 minutes. Delete the two demo posters when yours are in.
+## Updates
+Screen and poster changes need nothing on the stick: the app is a window onto the website.
+Only a change to the app itself needs a reinstall (uninstall first, then download `kiosk.apk` again).
 
 ## 4. Set up the Fire TV Stick
 
@@ -38,9 +33,6 @@ adb shell appops set io.github.movieposter SYSTEM_ALERT_WINDOW allow
 Unplug and test again, then turn ADB debugging off.
 
 Fire TV has no true lock: someone with the remote can still press Home.
-
-### Updating the app
-The app loads the website, so poster and page changes need no reinstall. If the app itself is rebuilt, uninstall it before installing the new file (each build is signed with a new debug key).
 
 ## Notes
 - The repository and site are public, so anyone with the link can see the posters. Publishing still needs your token.

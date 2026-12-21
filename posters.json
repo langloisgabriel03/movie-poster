@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "seconds": 10,
+    "fit": "contain",
+    "rotate": 0
+  },
+  "posters": [
+    { "title": "Now showing (demo)", "url": "demo/poster1.svg", "enabled": true },
+    { "title": "Coming soon (demo)", "url": "demo/poster2.svg", "enabled": true }
+  ]
+}

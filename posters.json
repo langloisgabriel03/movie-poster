@@ -1,7 +1,7 @@
 {
   "settings": {
     "seconds": 10,
-    "fit": "contain",
+    "fit": "cover",
     "rotate": 90
   },
   "posters": [
@@ -13,6 +13,11 @@
     {
       "title": "Coming soon (demo)",
       "url": "demo/poster2.svg",
+      "enabled": true
+    },
+    {
+      "title": "il fullxfull.6675774052 my8s",
+      "url": "https://i.etsystatic.com/20512669/r/il/840d4d/6675774052/il_fullxfull.6675774052_my8s.jpg",
       "enabled": true
     }
   ]
